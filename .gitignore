@@ -1,0 +1,8 @@
+node_modules
+.env
+dist
+
+# Frontend
+client/node_modules/
+client/dist/
+client/.env
